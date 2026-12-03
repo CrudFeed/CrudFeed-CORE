@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="120" height="120" alt="CrudFeed" src="https://github.com/user-attachments/assets/e40a109d-1ff5-488f-a6f1-423762d0e0bc">
+  <img width="120" height="120" alt="CORE" src="https://github.com/user-attachments/assets/508f05e1-dfd9-4633-8ffe-db1c6cf4f678" />
 </p>
 
 <h1 align="center">CrudFeed CORE</h1>
@@ -11,7 +11,7 @@
 <br>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Active_Development-blue?style=for-the-badge&logo=git&logoColor=white" alt="Status">
+  <img src="https://img.shields.io/badge/Status-Archive-red?style=for-the-badge&logo=git&logoColor=white" alt="Status">
   <img src="https://img.shields.io/badge/Type-Core_Library-brightgreen?style=for-the-badge&logo=git&logoColor=white" alt="Type">
 </p>
 
@@ -122,7 +122,12 @@ src/main/java/org/crudfeed/core/
 
 ## 🚧 Status
 
-Active development. Used as the foundation for all CrudFeed clients.
+> **Archived:** This repository is archived. The `CORE` module has been split into **DATA**, **LOGIC**, and **PROTOCOL**.
+
+### Where things moved
+- **DATA** — persistence, entities, and database access
+- **LOGIC** — core business logic and processing
+- **PROTOCOL** — DTOs, models, and communication contracts
 
 ---
 
