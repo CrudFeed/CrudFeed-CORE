@@ -1,7 +1,7 @@
 <p align="center">
   <img width="120" height="120" alt="CORE" src="https://github.com/user-attachments/assets/508f05e1-dfd9-4633-8ffe-db1c6cf4f678" />
 </p>
-
+ 
 <h1 align="center">CrudFeed CORE</h1>
 
 <p align="center">
